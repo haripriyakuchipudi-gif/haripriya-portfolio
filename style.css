@@ -388,3 +388,29 @@ footer{
 
 
 
+/* ================= MOBILE NAVBAR FIX ================= */
+@media (max-width: 768px){
+
+    nav{
+        flex-direction:column;   /* stack logo + menu */
+        align-items:center;
+        gap:10px;
+    }
+
+    nav ul{
+        flex-wrap:wrap;          /* allow wrapping */
+        justify-content:center;
+        gap:14px;
+    }
+
+    nav li{
+        display:flex;
+        align-items:center;
+    }
+
+    .icon-link{
+        font-size:22px;          /* slightly smaller for phone */
+    }
+}
+
+
